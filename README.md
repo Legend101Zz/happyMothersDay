@@ -13,3 +13,7 @@ https://legend101zz.github.io/happyMothersDay/
 - Harden the log line so the error survives the round trip instead of being flattened.
 - Correct the cache key so a failure names the thing that actually failed.
 - Tighten the pagination cursor so the ordering holds across runs.
+
+### 2023-05-21
+- Trace the build step so the reported count matches the count actually performed.
+- Validate the dependency version so a stale cache cannot outlive its source.
