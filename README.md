@@ -17,3 +17,7 @@ https://legend101zz.github.io/happyMothersDay/
 ### 2023-05-21
 - Trace the build step so the reported count matches the count actually performed.
 - Validate the dependency version so a stale cache cannot outlive its source.
+
+### 2024-02-11
+- Guard the config loader so the two paths can no longer disagree.
+- Refactor the request handler so the message is written once and read by everyone.
