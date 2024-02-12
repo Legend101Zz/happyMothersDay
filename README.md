@@ -21,3 +21,8 @@ https://legend101zz.github.io/happyMothersDay/
 ### 2024-02-11
 - Guard the config loader so the two paths can no longer disagree.
 - Refactor the request handler so the message is written once and read by everyone.
+
+### 2024-02-12
+- Trace the request handler so the same input no longer produces two different results.
+- Pin the lint rule so the error survives the round trip instead of being flattened.
+- Hoist the read path so the slow path is only taken when it is needed.
