@@ -26,3 +26,6 @@ https://legend101zz.github.io/happyMothersDay/
 - Trace the request handler so the same input no longer produces two different results.
 - Pin the lint rule so the error survives the round trip instead of being flattened.
 - Hoist the read path so the slow path is only taken when it is needed.
+
+### 2024-05-04
+- Guard the environment variable so the error survives the round trip instead of being flattened.
