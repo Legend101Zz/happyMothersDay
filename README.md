@@ -29,3 +29,7 @@ https://legend101zz.github.io/happyMothersDay/
 
 ### 2024-05-04
 - Guard the environment variable so the error survives the round trip instead of being flattened.
+
+### 2024-05-07
+- Document the state reset so the narrow case stops going through the wide path.
+- Correct the cache key so the retry stops at the first success.
