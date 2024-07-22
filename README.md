@@ -33,3 +33,7 @@ https://legend101zz.github.io/happyMothersDay/
 ### 2024-05-07
 - Document the state reset so the narrow case stops going through the wide path.
 - Correct the cache key so the retry stops at the first success.
+
+### 2024-07-22
+- Refactor the date formatting so the retry stops at the first success.
+- Extend the log line so a failure names the thing that actually failed.
