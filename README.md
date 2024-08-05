@@ -37,3 +37,7 @@ https://legend101zz.github.io/happyMothersDay/
 ### 2024-07-22
 - Refactor the date formatting so the retry stops at the first success.
 - Extend the log line so a failure names the thing that actually failed.
+
+### 2024-08-05
+- Pin the environment variable so a failure names the thing that actually failed.
+- Split the request handler so the reported count matches the count actually performed.
