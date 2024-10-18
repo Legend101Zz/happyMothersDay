@@ -41,3 +41,6 @@ https://legend101zz.github.io/happyMothersDay/
 ### 2024-08-05
 - Pin the environment variable so a failure names the thing that actually failed.
 - Split the request handler so the reported count matches the count actually performed.
+
+### 2024-10-18
+- Harden the health endpoint so the same input no longer produces two different results.
