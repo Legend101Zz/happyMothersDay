@@ -44,3 +44,7 @@ https://legend101zz.github.io/happyMothersDay/
 
 ### 2024-10-18
 - Harden the health endpoint so the same input no longer produces two different results.
+
+### 2024-10-28
+- Fix the dependency version so the narrow case stops going through the wide path.
+- Hoist the retry ladder so the error survives the round trip instead of being flattened.
