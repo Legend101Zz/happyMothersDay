@@ -48,3 +48,6 @@ https://legend101zz.github.io/happyMothersDay/
 ### 2024-10-28
 - Fix the dependency version so the narrow case stops going through the wide path.
 - Hoist the retry ladder so the error survives the round trip instead of being flattened.
+
+### 2025-02-07
+- Instrument the health endpoint so the ordering holds across runs.
