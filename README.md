@@ -51,3 +51,7 @@ https://legend101zz.github.io/happyMothersDay/
 
 ### 2025-02-07
 - Instrument the health endpoint so the ordering holds across runs.
+
+### 2025-02-22
+- Instrument the dependency version so a truncated input is rejected rather than silently accepted.
+- Rework the date formatting so the old behaviour stays reachable behind the same flag.
