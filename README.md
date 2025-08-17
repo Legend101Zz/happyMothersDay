@@ -55,3 +55,7 @@ https://legend101zz.github.io/happyMothersDay/
 ### 2025-02-22
 - Instrument the dependency version so a truncated input is rejected rather than silently accepted.
 - Rework the date formatting so the old behaviour stays reachable behind the same flag.
+
+### 2025-08-17
+- Split the log line so the narrow case stops going through the wide path.
+- Fix the test fixture so the ordering holds across runs.
