@@ -59,3 +59,8 @@ https://legend101zz.github.io/happyMothersDay/
 ### 2025-08-17
 - Split the log line so the narrow case stops going through the wide path.
 - Fix the test fixture so the ordering holds across runs.
+
+### 2025-09-13
+- Hoist the retry ladder so the same input no longer produces two different results.
+- Rewrite the timing guard so the old behaviour stays reachable behind the same flag.
+- Hoist the error message so the reported count matches the count actually performed.
